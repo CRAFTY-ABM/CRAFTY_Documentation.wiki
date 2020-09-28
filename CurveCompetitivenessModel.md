@@ -8,7 +8,7 @@ demand before the result is multiplied by the cell\'s production!
 Code Example
 ============
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: xml; gutter: false; theme: Eclipse" theme="Eclipse"}
+```xml
 <competition class="org.volante.abm.example.CurveCompetitivenessModel">
     <curve service="Meat">
         <curve class="com.moseph.modelutils.curve.LinearFunction" a="3.0" b="3.0" />

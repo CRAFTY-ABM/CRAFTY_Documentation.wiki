@@ -71,6 +71,6 @@ Generalised Logistic
 |Q|0.5||
 |B||Growth rate|
 |M||Time of maximum growth|
-|v||Together with Q shifts the asymptote, but don't have good guidance at the moment.|
+|v|0.5|Together with Q shifts the asymptote, but don't have good guidance at the moment.|
 
 	 

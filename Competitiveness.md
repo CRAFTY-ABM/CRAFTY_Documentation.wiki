@@ -14,9 +14,8 @@ As demand can be modelled at
 Computation
 ===========
 
+![240128830](https://user-images.githubusercontent.com/46784068/94438684-bb602400-019f-11eb-876c-13d80f4d2df4.png)
 
-![](attachments/189500943/240128830.png)
-Implementations
 ===============
 
 Current implementations are:

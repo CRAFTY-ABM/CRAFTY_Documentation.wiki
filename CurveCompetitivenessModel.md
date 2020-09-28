@@ -49,7 +49,8 @@ Sigmoid
 | H         | 1       | x-value when 0.5a is reached                                                      |
 | P         | 2       | Controls steepness (see figure). Note that even numbers result in values all >= 0 |
 
- 
+![287835339](https://user-images.githubusercontent.com/46784068/94449507-6f67ac00-01ac-11eb-98f0-242db28c2d33.png)
+
 ```xml
 <curve service="Cereal">
     <curve class="com.moseph.modelutils.curve.SigmoidFunction" A="1.0" H="1.0" P="3"/>
@@ -60,4 +61,16 @@ Sigmoid
 Generalised Logistic
 --------------------
 
-A + {K-A \\over {(1 + Q\\exp(-B(x - m)))\^{1\\over v}}}
+<!--A + {K-A \\over {(1 + Q\\exp(-B(x - m)))\^{1\\over v}}}-->
+<img src="https://render.githubusercontent.com/render/math?math=\Huge Competitiveness=A %2B {{K-A} \over {(1 %2B Q \exp (-B(x - m)))\^{1\over v}}}"/> 
+
+| Parameter | Default | Description                                                                       |
+|-----------|---------|-----------------------------------------------------------------------------------|
+|K|0|The ending value|
+|A|0|The starting value (defaults to 0)|
+|Q|0.5||
+|B||Growth rate|
+|M||Time of maximum growth|
+|v||Together with Q shifts the asymptote, but don't have good guidance at the moment.|
+
+	 

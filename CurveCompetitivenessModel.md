@@ -41,7 +41,7 @@ Curves
 Sigmoid
 -------
 <!--{ax\^p} \\over {(h\^p + \|x\^p\|)}-->
-<img src="https://render.githubusercontent.com/render/math?math=\frac{ax^p}{h^{p}%2B|x^{p}|}" width="100"/> 
+<img src="https://render.githubusercontent.com/render/math?math=\Huge Competitiveness=\frac{ax^p}{h^{p}%2B|x^{p}|}"/> 
  
 | Parameter | Default | Description                                                                       |
 |-----------|---------|-----------------------------------------------------------------------------------|

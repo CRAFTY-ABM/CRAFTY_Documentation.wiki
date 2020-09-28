@@ -16,8 +16,7 @@ Computation
 
 ![240128830](https://user-images.githubusercontent.com/46784068/94438684-bb602400-019f-11eb-876c-13d80f4d2df4.png)
 
-===============
-
+ 
 Current implementations are:
 
 -   [SimpleCompetitivenessModel](SimpleCompetitivenessModel_189500938.html):

@@ -14,7 +14,7 @@ Computation
  
 Current implementations are:
 
--   [SimpleCompetitivenessModel](SimpleCompetitivenessModel_189500938.html):
+-   [SimpleCompetitivenessModel](../SimpleCompetitivenessModel):
     this is essentially the dot product of production and residual
     demand, with a couple of optional tweaks.
 -   [CurveCompetitivenessModel](CurveCompetitivenessModel_223984147.html):

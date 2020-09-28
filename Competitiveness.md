@@ -1,7 +1,4 @@
-Created by [ Dave Murray-Rust]{.author}, last modified by [ Sascha
-Holzhauer]{.editor} on Oct 21, 2014
-
-Overview {#Competitiveness-Overview}
+Overview
 ========
 
 Competitiveness is designed to capture the idea of the value which

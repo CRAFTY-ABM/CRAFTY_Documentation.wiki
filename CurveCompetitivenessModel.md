@@ -38,7 +38,7 @@ Parameters
 Curves
 ======
 
-Sigmoid
+![Sigmoid](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/SigmoidFunction.java)
 -------
 <!--{ax\^p} \\over {(h\^p + \|x\^p\|)}-->
 <img src="https://render.githubusercontent.com/render/math?math=\Huge Competitiveness=\frac{ax^p}{h^{p}%2B|x^{p}|}"/> 
@@ -49,7 +49,7 @@ Sigmoid
 | H         | 1       | x-value when 0.5a is reached                                                      |
 | P         | 2       | Controls steepness (see figure). Note that even numbers result in values all >= 0 |
 
-![287835339](https://user-images.githubusercontent.com/46784068/94449507-6f67ac00-01ac-11eb-98f0-242db28c2d33.png)
+![SigmoidFunction](https://user-images.githubusercontent.com/46784068/94449507-6f67ac00-01ac-11eb-98f0-242db28c2d33.png)
 
 ```xml
 <curve service="Cereal">
@@ -58,7 +58,7 @@ Sigmoid
 ```
  
 
-Generalised Logistic
+![Generalised Logistic](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/GeneralisedLogisticFunction.java)
 --------------------
 
 <!--A + {K-A \\over {(1 + Q\\exp(-B(x - m)))\^{1\\over v}}}-->

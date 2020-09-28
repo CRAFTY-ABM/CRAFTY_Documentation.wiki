@@ -18,8 +18,8 @@ Computation
 ===========
 
 
-[![](attachments/189500943/240128830.png)
-Implementations {#Competitiveness-Implementations}
+![](attachments/189500943/240128830.png)
+Implementations
 ===============
 
 Current implementations are:

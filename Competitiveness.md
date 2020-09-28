@@ -11,16 +11,14 @@ supply (or residual demand) and productivity, but the way this is
 managed can have strong implications for model behaviour
 
 As demand can be modelled at
-[Region](/pages/createpage.action?spaceKey=CRAFTY&title=Region&linkCreation=true&fromPageId=189500943){.createlink}al
-and
-[Cell](/pages/createpage.action?spaceKey=CRAFTY&title=Cell&linkCreation=true&fromPageId=189500943){.createlink}
-levels, so can competitiveness be calculated.
+[Region](Region)
+[Cell](Cell) 
 
-Computation {#Competitiveness-Computation}
+Computation
 ===========
 
-[![](attachments/189500943/240128830.png){.confluence-embedded-image}]{.confluence-embedded-file-wrapper}
 
+[![](attachments/189500943/240128830.png)
 Implementations {#Competitiveness-Implementations}
 ===============
 

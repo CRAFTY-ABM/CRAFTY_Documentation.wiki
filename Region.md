@@ -1,0 +1,1 @@
+A region is within a scenario's world (note that it is also possible to bypass the world XML file and define regions directly within the scenario XML file). There are three different ways of defining regions by means of a world XML file:

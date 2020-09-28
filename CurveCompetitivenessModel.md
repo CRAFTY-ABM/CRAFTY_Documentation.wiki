@@ -37,6 +37,7 @@ Parameters
 
 Curves
 ======
+Defined in [https://github.com/CRAFTY-ABM/modelling-utilities/tree/master/src/com/moseph/modelutils/curve](https://github.com/CRAFTY-ABM/modelling-utilities/tree/master/src/com/moseph/modelutils/curve)
 
 [Sigmoid](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/SigmoidFunction.java)
 -------

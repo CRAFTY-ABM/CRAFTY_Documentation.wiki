@@ -41,7 +41,7 @@ Curves
 Sigmoid
 -------
 <!--{ax\^p} \\over {(h\^p + \|x\^p\|)}-->
-<img src="https://render.githubusercontent.com/render/math?math=\frac{ax^p}{h^{p}{+}|x^{p}|}" width="100"/> 
+<img src="https://render.githubusercontent.com/render/math?math=\frac{ax^p}{h^{p}%2B|x^{p}|}" width="100"/> 
  
 | Parameter | Default | Description                                                                       |
 |-----------|---------|-----------------------------------------------------------------------------------|

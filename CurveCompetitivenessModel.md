@@ -38,7 +38,7 @@ Parameters
 Curves
 ======
 
-![Sigmoid](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/SigmoidFunction.java)
+[Sigmoid](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/SigmoidFunction.java)
 -------
 <!--{ax\^p} \\over {(h\^p + \|x\^p\|)}-->
 <img src="https://render.githubusercontent.com/render/math?math=\Huge Competitiveness=\frac{ax^p}{h^{p}%2B|x^{p}|}"/> 
@@ -58,7 +58,7 @@ Curves
 ```
  
 
-![Generalised Logistic](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/GeneralisedLogisticFunction.java)
+[Generalised Logistic](https://github.com/CRAFTY-ABM/modelling-utilities/blob/master/src/com/moseph/modelutils/curve/GeneralisedLogisticFunction.java)
 --------------------
 
 <!--A + {K-A \\over {(1 + Q\\exp(-B(x - m)))\^{1\\over v}}}-->

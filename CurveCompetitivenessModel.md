@@ -1,4 +1,4 @@
-Overview {#CurveCompetitivenessModel-Overview}
+Overview 
 ========
 
 A more complex model of competitiveness allowing the applications of

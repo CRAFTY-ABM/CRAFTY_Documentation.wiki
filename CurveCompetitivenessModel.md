@@ -43,16 +43,14 @@ Sigmoid
 
 {ax\^p} \\over {(h\^p + \|x\^p\|)}
 
-::: {.table-wrap}
-  Parameter   Default   Description
-  ----------- --------- ------------------------------------------------------------------------------------
-  A           1         Asymptote
-  H           1         x-value when 0.5a is reached
-  P           2         Controls steepness (see figure). Note that even numbers result in values all \>= 0
-:::
+| Parameter | Default | Description                                                                       |
+|-----------|---------|-----------------------------------------------------------------------------------|
+| A         | 1       | Asymptote                                                                         |
+| H         | 1       | x-value when 0.5a is reached                                                      |
+| P         | 2       | Controls steepness (see figure). Note that even numbers result in values all >= 0 |
 
  
-```
+```xml
 <curve service="Cereal">
     <curve class="com.moseph.modelutils.curve.SigmoidFunction" A="1.0" H="1.0" P="3"/>
 </curve>

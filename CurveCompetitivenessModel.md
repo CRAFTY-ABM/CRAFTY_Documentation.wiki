@@ -40,9 +40,9 @@ Curves
 
 Sigmoid
 -------
-
-{ax\^p} \\over {(h\^p + \|x\^p\|)}
-
+<!--{ax\^p} \\over {(h\^p + \|x\^p\|)}-->
+<img src="https://render.githubusercontent.com/render/math?math=\frac{ax^p}{h^p + |x^p|}"> 
+ 
 | Parameter | Default | Description                                                                       |
 |-----------|---------|-----------------------------------------------------------------------------------|
 | A         | 1       | Asymptote                                                                         |

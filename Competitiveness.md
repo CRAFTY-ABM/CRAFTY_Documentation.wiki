@@ -17,7 +17,7 @@ Current implementations are:
 -   [SimpleCompetitivenessModel](SimpleCompetitivenessModel):
     this is essentially the dot product of production and residual
     demand, with a couple of optional tweaks.
--   [CurveCompetitivenessModel](CurveCompetitivenessModel_223984147.html):
+-   [CurveCompetitivenessModel](CurveCompetitivenessModel):
     a more complex model of competitiveness allowing the applications of
     functions.
  

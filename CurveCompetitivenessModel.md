@@ -1,7 +1,7 @@
 Overview 
 ========
 
-A more complex model of competitiveness allowing the applications of
+A more complex model of [competitiveness](competitiveness) allowing the applications of
 functions. Note that the function is applied to the per-cell residual
 demand before the result is multiplied by the cell\'s production!
 

@@ -25,16 +25,15 @@ Code Example
 Parameters
 ==========
 
-
-Name                 Type      Default     Description
--------------------- --------- ----------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  removeCurrentLevel   boolean   false       If set to true, then the current supply will be added back to the residual demand, so competitiveness is calculated as if the cell is currently empty.
-  removeNegative       boolean   false       If set to true, all negative demand (i.e. oversupply) is removed from the dot product.
-  curve                Curve     \-          A set of curves which are loaded in. The attribute \"service\" is required as key.
-  linearCSV            String    null        If this points to a csv file with the columns `serviceColumn`, `interceptColumn`, `slopeColumn` this will be loaded as a set of linear functions with the given parameters.
-  serviceColumn        String    Service     Service the row is applied to
-  interceptColumn      String    Intercept   IIntercept of linear function
-  slopeColumn          String    Slope       Slope of linear function
+| Name               | Type    | Default   | Description                                                                                                                                                           |
+|--------------------|---------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| removeCurrentLevel | boolean | false     | If set to true, then the current supply will be added back to the residual demand, so competitiveness is calculated as if the cell is currently empty.                |
+| removeNegative     | boolean | false     | If set to true, all negative demand (i.e. oversupply) is removed from the dot product.                                                                                |
+| curve              | Curve   | -         | A set of curves which are loaded in. The attribute "service" is required as key.                                                                                      |
+| linearCSV          | String  | null      | If this points to a csv file with the columns serviceColumn, interceptColumn, slopeColumn this will be loaded as a set of linear functions with the given parameters. |
+| serviceColumn      | String  | Service   | Service the row is applied to                                                                                                                                         |
+| interceptColumn    | String  | Intercept | IIntercept of linear function                                                                                                                                         |
+| slopeColumn        | String  | Slope     | Slope of linear function      
 
 Curves
 ======

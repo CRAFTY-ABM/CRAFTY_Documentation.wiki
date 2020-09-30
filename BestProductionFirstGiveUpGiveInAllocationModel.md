@@ -121,6 +121,5 @@ AllocationModel versions, and showed huge differences:
  
  Since JavaFx SortedSet is by far the most efficient version it was
 backported to java 7 using
-[retrolambda](https://github.com/orfjackal/retrolambda){.external-link}
-and is available in CRAFTY\_Parallel.
+[retrolambda](https://github.com/orfjackal/retrolambda) and is available in CRAFTY\_Parallel.
   

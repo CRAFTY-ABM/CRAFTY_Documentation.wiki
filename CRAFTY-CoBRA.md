@@ -9,11 +9,15 @@ Features
 * Persistence of agents over land use change
 * Associate a home cell with each agent which is important when agents are allowed to manage multiple cells
 * Decision triggers that initiate decision making dependent on defined criteria (e.g., gap between service supply and demand)
-* Allow several modes of decision making for both land manager and institutional agents (via integration of LARA framework with the consideration of individual preferences and potential actions)
-* Deliberative/Rational
-* Habitual
-* Rule-based
-* Explorative
+-   Allow several modes of decision making for both land manager and
+    institutional agents (via integration of
+    [LARA](http://lara-framework.sourceforge.net/){.external-link}
+    framework with the consideration of individual preferences and
+    potential actions)\
+    -   Deliberative/Rational
+    -   Habitual
+    -   Rule-based
+    -   Explorative
 * Enable social decision making
 * Global and regional institutions with distinct sets of potential actions
 * Dynamic production models (function for maximum production)

@@ -1,12 +1,12 @@
 Overview  
 ========
  
--   [Overview](#BestProductionFirstGiveUpGiveInAllocationModel-Overview)
--   [Operation](#BestProductionFirstGiveUpGiveInAllocationModel-Operation)
--   [Parameters](#BestProductionFirstGiveUpGiveInAllocationModel-Parameters)
+-   [Overview]
+-   [Operation]
+-   [Parameters]
 -   [Configuration
-    Example](#BestProductionFirstGiveUpGiveInAllocationModel-ConfigurationExample)
--   [Performance](#BestProductionFirstGiveUpGiveInAllocationModel-Performance)
+    Example]
+-   [Performance]
  
 
 This model is implemented to speed up the process of giving in in a
@@ -31,7 +31,7 @@ Each timestep, the model does the following:
     -   a potential agent\'s production changes, e.g. due to innovation
         (the entire set for that potential agents is re-initialised).
 -   **numTakeovers** times, the set of
-    [PotentialAgent](https://www.wiki.ed.ac.uk/pages/createpage.action?spaceKey=CRAFTY&title=PotentialAgent&linkCreation=true&fromPageId=189500924){.createlink}s
+    [PotentialAgent](PotentialAgent)s
     is sampled according to their competitiveness on a perfect cell
     (raised to an exponent): P(a)=Comp(a)\^b. This is done for every
     time to account for changes in supply. Then

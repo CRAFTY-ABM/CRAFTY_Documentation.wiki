@@ -1,0 +1,1 @@
+Potential agents are agent functional types which can occupy an empty cell or replace the current AFT of a cell based on its competitiveness. It is probabilistically modelled using Giving-up and Giving-in thresholds whether it actually happens or not. 

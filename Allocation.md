@@ -31,3 +31,18 @@ Current implementations are:
 Caveats 
 =======
  
+
+
+
+
+
+
+
+
+
+
+Land ownership within CRAFTY changes according to three different mechanisms, which simulate both individual and collective aspects of land use dynamics. Firstly, agents may abandon their land owing to their competitiveness score that falls below an agent’s giving-up threshold.
+Secondly, when land is unmanaged, due to abandonment or lack of managers, it can be taken over by a newly created agent, which is done for 20% of unmanaged cells each time step. By default, the set of functional roles is evaluated to determine their competitiveness score on each unmanaged cell (ca,i). The functional roles are sampled such that the probability of a role a attempting to take over a cell scales with its competitiveness on a cell with ‘perfect’ capital levels; 𝑃(𝑎) ∝ 𝑐􏰀,􏰁􏰐.
+For more general land use transitions, an allocation procedure runs between active and potential agents to determine ownership changes. This includes direct competition, where incoming agents attempt to take over existing
+14 cells; such an attempt succeeds where the new agent has a competitiveness on the cell greater than or equal to
+the existing agent’s competitiveness plus its giving-in threshold: 𝑐􏰅􏰄􏰊 ≥ 𝑐􏰇􏰋􏰌􏰌 + 𝑔𝑖𝑣𝑖𝑛𝑔 􏰇􏰋􏰌􏰌.

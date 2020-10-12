@@ -1,0 +1,1 @@
+Land managers and institutions are represented explicitly as agents in CRAFTY. Both share a common architecture where agents are made up of a behavioural type (BT) describing their capabilities of decision making, a functional role (FR) characterising the function and role in the system, and a collection of properties.

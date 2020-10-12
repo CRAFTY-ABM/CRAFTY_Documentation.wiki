@@ -3,3 +3,6 @@ CRAFTY is based on a grid of cells, representing any absolute spatial scale. Cel
 Cells are small enough to capture different land uses sufficiently. Each cell is managed by a single agent. Multiple ownership of cells is not supported.    
 
 Two types of agent collectives exist during a course of a simulation run. First is the list of agents that possess land parcels (cells) in simulated landscape (grid). Second is the list of [potential agents](PotentialAgent) that enter the system to [takeover](Allocation) cells from existing agents (if possible) or occupy a vacant or abandoned cell on the grid. However, these collectives are not represented explicitly and do not have any impact on simulations.
+
+
+- [Perfect cell](PerfectCell)

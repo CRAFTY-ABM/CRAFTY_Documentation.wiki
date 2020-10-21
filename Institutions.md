@@ -61,7 +61,7 @@ Each Region has a set of Institutions, whose effects are combined.
 Institutions can have any internal structure, but there are a number of
 subclasses with distinctive functionality.
 
-Setup {#Institutions-Setup}
+Setup
 =====
 
 Institutions are included in Region files, either as `institutions`
@@ -104,10 +104,10 @@ In the instituionFile it is possible to define a single institution
 </institutionsList>
 ```  
 
-Implementations of Institutions {#Institutions-ImplementationsofInstitutions}
+Implementations of Institutions
 ===============================
 
-DefaultInstitution {#Institutions-DefaultInstitution}
+DefaultInstitution
 ------------------
 
 There are three methods to override to do useful things with
@@ -137,7 +137,7 @@ for services, and to add/subtract capital levels. This may not be useful
 on its own, but it should be a useful starting point for defining more
 detailed functionality.
 
-InnovativeInstitution {#Institutions-InnovativeInstitution}
+InnovativeInstitution 
 ---------------------
 
 This innovation is capable of triggering innovations at certain ticks.

@@ -1,6 +1,6 @@
 Institutions can be regional or global and are assigned a behavioural type (see Table 1) that is responsible for their complex decision making on actions they perform (see section 2. Individual Decision Making, Institutions).
 
-At each modelled time step, institutional agents perceive the land use system and possibly trigger decision making as defined. Then, the level of service production achieved by an agent is given a benefit value via a benefit function that relates production levels to unmet demand. Agents compete for land based on these benefit values, and this com- petition is affected by individual or typological behaviour. Table 3 gives an overview of the CRAFTY SIRIOS simulation schedule.
+At each modelled time step, institutional agents perceive the land use system and possibly trigger decision making as defined. Then, the level of service production achieved by an agent is given a benefit value via a benefit function that relates production levels to unmet demand. Agents compete for land based on these benefit values, and this competition is affected by individual or typological behaviour. Table 3 gives an overview of the CRAFTY simulation schedule.
 
 All of the institutional agents then have a chance to update their policies if the desired land use effects have not occurred (according to user-defined criteria related to the above updates), in particular their effects on benefit values.
 
@@ -9,7 +9,7 @@ Institutional decision making is inspired by the Theory of Planned Behaviour (TP
 
 
 
-Design assumptions made in CRAFTY SIRIOS for the modelling of institution agents.
+Design assumptions made in CRAFTY for the modelling of institution agents.
 -------------------------------------
 
 CRAFTY models two separate kinds of decision making, namely land use behaviour of land managers on the micro level and decisions about subsidising by institutional agents on two levels (regional and global).

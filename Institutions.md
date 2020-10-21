@@ -75,7 +75,7 @@ Possible effects are on
     effective level, taking into account institutional adjustment
 
 There are a number of different kinds of institutions implemented. See
-[Setup of Institutions](Institutions_189500922.html) for their details
+[Setup of Institutions](SetUpInstitutions) for their details
 and configuration.
 
 
